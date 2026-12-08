@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anagran · план работы продюсера</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Onest:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: деловой документ для руководителя, спокойный, научный
+   IDEA: программа университета - лестница от открытой лекции до активного партнёра
+   PICTURE: лестница врача в первом экране
+   COLOUR and TYPE: белый, чернила, глубокий бирюзовый; PT Serif + Onest
+   LAYOUT: суть сверху, ключевое направление, дополнительное, первые шаги */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--soft:light-dark(#f2f6f6,#142024);--ink:light-dark(#14161a,#e8eeee);--muted:light-dark(#5b6468,#9aa8ab);--line:light-dark(#dfe6e7,#24343a);--teal:light-dark(#0b5d63,#5fc0c6);--teal-bg:light-dark(#0b5d63,#0f3d42);--on:#ffffff;--serif:"PT Serif",Georgia,serif;--sans:"Onest","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0;text-wrap:balance;line-height:1.1}
+p{margin:0}
+a{color:var(--teal)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head><body>
+
+<style>
+.nav{display:flex;gap:6px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);font-size:14.5px;white-space:nowrap}
+.nav a{color:var(--muted);text-decoration:none;flex:none}.nav a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{font-size:14px;color:var(--teal);font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5vw,52px);margin-bottom:18px}
+.hero .lead{font-size:18px;color:var(--muted);max-width:56ch}
+.by{margin-top:22px;font-size:14.5px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:600}
+.ladder{background:var(--teal-bg);color:var(--on);border-radius:6px;padding:26px 24px 22px;display:flex;flex-direction:column;gap:10px}
+.ladder .cap{font-size:13.5px;opacity:.8;margin-bottom:4px}
+.rung{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;background:rgba(255,255,255,.08);border-radius:4px;padding:12px 14px}
+.rung:nth-child(3){margin-left:4%}.rung:nth-child(4){margin-left:8%}.rung:nth-child(5){margin-left:12%}.rung:nth-child(6){margin-left:16%;background:rgba(255,255,255,.2)}
+.rung i{font-style:normal;font-family:var(--serif);font-size:22px;opacity:.9;text-align:center}
+.rung b{display:block;font-weight:600;font-size:15.5px}
+.rung span{font-size:13.5px;opacity:.82}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.rung:nth-child(n){margin-left:0}}
+</style>
+<nav class="nav"><a href="#sum">Суть</a><a href="#now">Что есть сейчас</a><a href="#key">Ключевое направление</a><a href="#extra">Дополнительное направление</a></nav>
+<header class="band"><div class="in hero">
+  <div>
+    <p class="kicker">Итоги встреч с командой Anagran</p>
+    <h1>Университет Anagran как точка входа для врачей</h1>
+    <p class="lead">План работы продюсера-маркетолога: ключевое направление - привлечение и активация врачей через образовательные продукты университета, дополнительное - образовательные продукты для покупателей.</p>
+    <p class="by">Подготовила <b>Алина Севалкина</b>, продюсер образовательных проектов, победитель GetCourse «Продюсер года»</p>
+  </div>
+  <div class="ladder" aria-label="Путь врача в Anagran">
+    <p class="cap">Путь врача: от первой лекции до активного партнёра</p>
+    <div class="rung"><i>1</i><div><b>Открытый контент университета</b><span>разборы случаев, короткие лекции, аккаунт университета</span></div></div>
+    <div class="rung"><i>2</i><div><b>Открытый эфир-консилиум</b><span>бесплатная регистрация, врачи из любых городов</span></div></div>
+    <div class="rung"><i>3</i><div><b>Подписка на университет</b><span>когда наберётся большая новая аудитория врачей</span></div></div>
+    <div class="rung"><i>4</i><div><b>Партнёрство</b><span>полный доступ, код эксперта, обучение работе с продуктом</span></div></div>
+    <div class="rung"><i>5</i><div><b>Активный партнёр</b><span>рекомендует, зарабатывает, приводит коллег</span></div></div>
+  </div>
+</div></header>
+
+<style>
+.sec{border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+.sec .intro{color:var(--muted);max-width:68ch;margin-bottom:28px;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--soft);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:5px 11px;border-radius:3px;background:var(--bg);color:var(--teal)}
+.card.main{background:var(--teal-bg);color:var(--on)}
+.card.main .tag{background:rgba(255,255,255,.16);color:var(--on)}
+.card h3{font-size:24px}
+ul.l{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="sum"><div class="in">
+  <h2>Суть в двух направлениях</h2>
+  <p class="intro">У компании две ветки работы: с покупателями (сайт, социальные сети) и с партнёрами - врачами, нутрициологами, специалистами превентивной медицины. Моя ключевая зона - партнёрская ветка. Задачи этой ветки, как их сформулировала компания, - рекрутинг новых врачей и продажи через них.</p>
+  <div class="two">
+    <article class="card main">
+      <span class="tag">Ключевое направление</span>
+      <h3>Врачи и Университет Anagran</h3>
+      <ul class="l">
+        <li>Сделать университет главным УТП для врачей, а не бонусом к партнёрству.</li>
+        <li>Активировать текущее сообщество партнёров (более 2000 специалистов).</li>
+        <li>Привлекать новых врачей из разных городов через образовательные продукты.</li>
+        <li>Перевести офлайн-конференции в формат шоу с трансляцией вместо гастролей.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <span class="tag">Дополнительное направление</span>
+      <h3>Покупатели</h3>
+      <ul class="l">
+        <li>Образовательные продукты для широкой аудитории: марафоны и вебинары по понятным темам.</li>
+        <li>Блогеры, которые зовут не «купить БАД», а на образовательный продукт бренда.</li>
+        <li>Контент-воронки с тестами и подбором комплексов.</li>
+        <li>Раскрытие главного отличия: собственное производство и научная база.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fact{border-top:2px solid var(--teal);padding-top:14px;display:flex;flex-direction:column;gap:6px}
+.fact b{font-family:var(--serif);font-size:20px;line-height:1.25}
+.fact p{color:var(--muted);font-size:15.5px}
+.chan{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px}
+.chan a{background:var(--soft);border-radius:3px;padding:8px 13px;font-size:14.5px;text-decoration:none;color:var(--ink)}
+.chan a:hover{color:var(--teal)}
+.chan .no{background:transparent;border:1px dashed var(--teal);color:var(--teal);border-radius:3px;padding:8px 13px;font-size:14.5px}
+@media (max-width:860px){.facts{grid-template-columns:1fr 1fr}}@media (max-width:560px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="now"><div class="in">
+  <h2>Что есть сейчас</h2>
+  <p class="intro">Точка А по итогам встреч и открытых источников.</p>
+  <div class="facts">
+    <div class="fact"><b>Сильный продукт и доказуемое отличие</b><p>Собственное производство полного цикла по стандарту GMP, научно-исследовательский центр, рецептуры с практикующими врачами. У конкурентов-контрактников этого нет.</p></div>
+    <div class="fact"><b>Сообщество более 2000 врачей</b><p>Врач рекомендует продукцию, клиент закрепляется за ним по коду эксперта, врач получает процент с продаж. Значительная часть базы сейчас неактивна.</p></div>
+    <div class="fact"><b>Университет Anagran</b><p>Внутренняя платформа: еженедельные лекции практикующих врачей, кейсы, экспертные сессии. Доступ только у партнёров. Своего публичного аккаунта или канала у университета нет.</p></div>
+    <div class="fact"><b>Два года офлайн-конференций</b><p>Конференции для врачей и нутрициологов по городам. Сильный контент, но дорого, ограниченный охват, повторяющиеся лица и риски с перелётами. В 2027 году компания хочет уйти от гастролей.</p></div>
+    <div class="fact"><b>Формат-находка: консилиум</b><p>На последней конференции спикеры разбирали «ИИ-пациента» каждый со своей стороны, а затем вместе с залом. Это учит системному мышлению и хорошо откликается врачам.</p></div>
+    <div class="fact"><b>Барьер доверия</b><p>Врачи ожидают, что на мероприятиях производителя им будут «втюхивать». Поэтому образование должно давать реальную ценность и звучать отдельно от продажи.</p></div>
+  </div>
+  <div class="chan">
+    <a href="https://anagran.ru/">anagran.ru</a>
+    <a href="https://anagran.ru/sotrudnichestvo/">Партнёрство</a>
+    <a href="https://www.instagram.com/anagran.official">Instagram</a>
+    <a href="https://www.instagram.com/anagran.sport">Instagram · спорт</a>
+    <a href="https://t.me/anagran_official">Telegram</a>
+    <a href="https://t.me/anagran_sport">Telegram · спорт</a>
+    <a href="https://vk.ru/anagran.official">VK</a>
+    <a href="https://www.youtube.com/@Anagran">YouTube</a>
+    <a href="https://rutube.ru/channel/36061293/">Rutube</a>
+    <span class="no">Университет Anagran: публичных каналов нет</span>
+  </div>
+</div></section>
+
+<style>
+.blocks{display:flex;flex-direction:column}
+.bl{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px 40px;padding:30px 0;border-top:1px solid var(--line)}
+.bl:first-child{border-top:0;padding-top:4px}
+.bl h3{font-size:24px}
+.bl .sub{color:var(--muted);font-size:15px;margin-top:8px}
+.bl .body{display:flex;flex-direction:column;gap:12px}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:var(--soft);border-radius:3px;padding:7px 12px;font-size:14.5px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600;background:var(--soft)}
+td:first-child{font-weight:600;white-space:nowrap}
+.vers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ver{background:var(--soft);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px}.vtag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--teal)}@media (max-width:700px){.vers{grid-template-columns:1fr}}
+.quote{border-left:3px solid var(--teal);padding:6px 0 6px 16px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45}
+@media (max-width:820px){.bl{grid-template-columns:1fr}}
+@media (max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:600}}
+</style>
+<section class="band sec" id="key"><div class="in">
+  <h2>Ключевое направление: врачи и Университет Anagran</h2>
+  <p class="intro">Цель - чтобы врач хотел прийти именно в Anagran: производитель с научной базой говорит с ним от первого лица и даёт знания, которых нет на рынке. Работа идёт по семи блокам.</p>
+  <div class="blocks">
+
+    <div class="bl"><div><h3>1. Позиционирование университета</h3><p class="sub">Из бонуса - в главное УТП</p></div><div class="body">
+      <p>Сейчас университет звучит как «у вас ещё есть такой бонус». Его нужно упаковать как самостоятельный образовательный бренд для врачей превентивной и интегративной медицины: программа, спикеры, форматы, результат для практики.</p>
+      <p class="quote">Производитель с собственной наукой и производством учит врача встраивать нутрицевтики в клиническую практику - на реальных кейсах и с доказательной базой.</p>
+      <p>Содержательную часть («мясо») согласуем с научным консультантом компании, Александром Юрьевичем Королёвым. Моя часть - упаковка, смыслы, формат, путь врача и продажи.</p>
+    </div></div>
+
+    <div class="bl"><div><h3>2. Линейка образовательных продуктов</h3><p class="sub">Лестница от бесплатного к партнёрству</p></div><div class="body">
+      <div class="tw"><table class="stack">
+        <thead><tr><th>Ступень</th><th>Что получает врач</th><th>Задача для компании</th></tr></thead>
+        <tbody>
+          <tr><td>Открытый контент</td><td data-l="Что получает врач">Разборы клинических случаев, короткие лекции, мнения спикеров</td><td data-l="Задача для компании">Охват и доверие новых врачей</td></tr>
+          <tr><td>Эфир-консилиум</td><td data-l="Что получает врач">Бесплатная регистрация, разбор пациента несколькими специалистами</td><td data-l="Задача для компании">Контакты врачей из любых городов</td></tr>
+          <tr><td>Подписка</td><td data-l="Что получает врач">Ежемесячный доступ к лекциям университета без партнёрства</td><td data-l="Задача для компании">Выручка и прогрев к партнёрству. Имеет смысл только при большой новой аудитории врачей - до этого больше результата даст бесплатный образовательный контент в канале для врачей</td></tr>
+          <tr><td>Курсы по темам</td><td data-l="Что получает врач">Программы с методологом: ЖКТ, anti-age, щитовидная железа и другие</td><td data-l="Задача для компании">Глубина знаний о продукте</td></tr>
+          <tr><td>Партнёрство</td><td data-l="Что получает врач">Полный доступ, код эксперта, обучение работе с продуктом и доходу</td><td data-l="Задача для компании">Рекрутинг и продажи</td></tr>
+        </tbody>
+      </table></div>
+    </div></div>
+
+    <div class="bl"><div><h3>3. Статус и сертификация</h3><p class="sub">Идея на доработку: чтобы быть в университете было почётно</p></div><div class="body">
+      <p>Членство в Университете Anagran может означать, что врач развивается в превентивной медицине и его уровень подтверждён. Тогда в университет хотят попасть, а партнёрство становится следствием. Предлагаю проработать идею в двух версиях и выбрать вместе с командой.</p>
+      <div class="vers">
+        <div class="ver"><span class="vtag">Простая версия</span><ul class="l">
+          <li>Уровни: слушатель → сертифицированный специалист Anagran → эксперт и спикер университета.</li>
+          <li>Именные сертификаты университета по программам, с итоговым разбором кейса.</li>
+          <li>Каталог сертифицированных специалистов на anagran.ru: покупатель находит врача рядом с собой, врач получает пациентов. Это связывает обе ветки бизнеса.</li>
+        </ul></div>
+        <div class="ver"><span class="vtag">Сложная версия</span><ul class="l">
+          <li>Всё из простой версии плюс баллы НМО, которые врачи обязаны набирать для аккредитации.</li>
+          <li>Возможна только через партнёрство с аккредитованной организацией дополнительного образования или через аккредитацию отдельных мероприятий, в том числе онлайн-трансляций.</li>
+          <li>Требует отдельной проработки: условий, сроков, требований к содержанию.</li>
+        </ul></div>
+      </div>
+      <p><b>Похожая модель уже работает за рубежом.</b> У производителя добавок Metagenics есть образовательное подразделение Metagenics Institute для практикующих специалистов, сертификационная программа FirstLine Therapy и поддержка после сертификации. Институт функциональной медицины (IFM) выстроил вокруг сертификации статус: сертификат выделяет специалиста, а сертифицированные врачи попадают в публичный каталог для пациентов.</p>
+    </div></div>
+
+    <div class="bl"><div><h3>4. Шоу вместо гастролей</h3><p class="sub">Формат в духе «Однажды в России»</p></div><div class="body">
+      <p>Студия с небольшим залом врачей и спикерами на сцене, консилиум по живому кейсу, вопросы из зала и из онлайна. Зал создаёт энергию, а основная аудитория смотрит трансляцию из всех городов.</p>
+      <ul class="l">
+        <li>Регулярность: ежемесячно или ежеквартально, каждый выпуск - новая тема.</li>
+        <li>Одна съёмка даёт контент на месяц: полная запись для университета, нарезки для аккаунта университета, YouTube и Rutube.</li>
+        <li>Офлайн не исчезает: он становится студией и транслируется в онлайн как телепрограмма, а не «спикер на экране».</li>
+        <li>Масштаб зависит от бюджета: начать можно с меньшего формата и вырасти.</li>
+      </ul>
+    </div></div>
+
+    <div class="bl"><div><h3>5. Активация текущей базы</h3><p class="sub">Более 2000 специалистов</p></div><div class="body">
+      <ul class="l">
+        <li><b>Аудит.</b> Выгрузка по партнёрам: кто рекомендует, сколько клиентов закреплено, кто перестал и когда.</li>
+        <li><b>Сегменты.</b> Активные, затихшие, ни разу не рекомендовавшие. Для каждого - свой сценарий возвращения.</li>
+        <li><b>Личный контакт.</b> Выяснить, почему врач перестал рекомендовать, и вернуть его через образовательный продукт, а не через напоминание о продаже.</li>
+        <li><b>Обучение доходу.</b> Системная программа для партнёров: как встроить продукт в практику, как объяснить пациенту, как вырастить доход. Врачи уже сами об этом просят.</li>
+        <li><b>Соцсети врачей.</b> Отобрать партнёров с живыми блогами и помочь им вести контент, который ведёт к бренду через их код.</li>
+      </ul>
+    </div></div>
+
+    <div class="bl"><div><h3>6. Привлечение новых врачей</h3><p class="sub">Свои каналы университета и трафик</p></div><div class="body">
+      <p>Предлагаю завести отдельные каналы университета (Telegram и Instagram, длинные форматы на YouTube) и заходить к врачам только через образование. Основные аккаунты бренда остаются для покупателей.</p>
+      <div class="pill-row"><span class="pill">Бесплатный трафик: контент университета</span><span class="pill">Рекомендации партнёров: «приведи коллегу»</span><span class="pill">Посевы во врачебных каналах</span><span class="pill">Врачи-блогеры</span><span class="pill">Контекстная реклама</span><span class="pill">Профессиональные сообщества по городам</span></div>
+      <p>Путь: контент университета → регистрация на эфир-консилиум → подписка или курс → партнёрство.</p>
+    </div></div>
+
+    <div class="bl"><div><h3>7. Доверие и метрики</h3><p class="sub">Чтобы не было ощущения «будут втюхивать»</p></div><div class="body">
+      <ul class="l">
+        <li>Ценность лекции не зависит от того, купит ли врач продукт. Продукт появляется как инструмент в кейсе, а не как цель эфира.</li>
+        <li>Доказательность: исследования, данные производства, открытость спикеров.</li>
+        <li>Что считаем: число активных партнёров и доля реактивированных, новые врачи в месяц по городам, доходимость до эфиров, конверсия в подписку и партнёрство, выручка через коды экспертов.</li>
+      </ul>
+    </div></div>
+  </div>
+</div></section>
+
+<style>
+.extra .card{background:var(--soft)}
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hl{background:var(--teal-bg);color:var(--on);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:10px;grid-column:1/-1}
+.hl h3{font-size:24px}
+.hl .quote{border-color:rgba(255,255,255,.6)}
+@media (max-width:760px){.ex-grid{grid-template-columns:1fr}}
+</style>
+<section class="band sec extra" id="extra"><div class="in">
+  <h2>Дополнительное направление: покупатели</h2>
+  <p class="intro">С покупателями уже работает отдельная команда, поэтому здесь я фиксирую идеи, которые могу взять на себя, когда появится ресурс (как обсуждали). Главная мысль: Anagran - не просто компания БАДов, а производство, наука, врачи и университет. Это и нужно продавать.</p>
+  <div class="ex-grid">
+    <div class="hl">
+      <h3>Блогер зовёт не на БАД, а на образование</h3>
+      <p>Обычная интеграция: блогер рассказывает, что пьёт добавку. Здесь связка сильнее: блогер говорит, что сам пьёт продукты Anagran и идёт на их марафон про ЖКТ, потому что у бренда своё производство, свой университет и врачи. Так интеграция продаёт и продукт, и образование, и доверие к бренду.</p>
+      <p class="quote">«Я пью эти добавки и сама иду на марафон Anagran про ЖКТ - присоединяйтесь».</p>
+    </div>
+    <article class="card"><h3>Образовательные продукты для широкой аудитории</h3><ul class="l"><li>Марафоны и вебинары по понятным темам: здоровый ЖКТ, кожа, сон, энергия, anti-age.</li><li>Спикеры - врачи из сообщества Anagran: это преимущество, которого нет у конкурентов.</li><li>Смыслы о сырье и производстве встроены в пользу, а не в лобовую продажу.</li></ul></article>
+    <article class="card"><h3>Контент-воронки с тестами</h3><ul class="l"><li>Короткий ролик на узкую тему ведёт на тест или диагностику в стиле бренда.</li><li>Человек узнаёт вероятную причину своей проблемы и получает подбор комплекса.</li><li>Вопросы теста составляются вместе с методологом.</li></ul></article>
+    <article class="card"><h3>Позиционирование</h3><ul class="l"><li>Показать производство изнутри: GMP, лаборатория, документы, люди.</li><li>Ответить на вопрос «почему этот БАД, а не с маркетплейса».</li></ul></article>
+    <article class="card"><h3>Связь двух направлений</h3><ul class="l"><li>Покупатель видит смысл: «нам важно, чтобы рекомендация пришла от врача и была только тем, что вам нужно».</li><li>Врач, который смотрит тот же контент, видит путь в партнёрство.</li><li>Без ощущения сетевой схемы: репутационные риски продумываем заранее.</li></ul></article>
+  </div>
+</div></section>
+
+
+</body></html>
